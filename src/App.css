@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+}
+#root {
+  height: 100%x;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.basket-details {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.basket-details img {
+  margin: 0 10px;
+}
+.basket-details .p1 {
+  width: 350px;
+  margin: 0 10px;
+}
+.basket-details .p2 {
+  font-weight: bold;
+  color: #bb121b;
+}
+.delete-button {
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin: 0 10px;
+  background-color: lightcoral;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.delete-button:hover {
+  background-color: #bb121b;
+}
+.amount-text {
+  text-align: center;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
