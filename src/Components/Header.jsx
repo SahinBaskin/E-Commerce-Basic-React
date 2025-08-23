@@ -33,7 +33,7 @@ function Header() {
   return (
     <div className="flex-container">
       <div className="flex-row" onClick={() => navigat("/")}>
-        <img className="logo" src="./public/images/logo5.png" alt="" />
+        <img className="logo" src="/public/images/logo5.png" alt="" />
         <p className="logo-text">SAHIN BASKIN</p>
       </div>
       <div className="flex-row">
